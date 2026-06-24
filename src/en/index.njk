@@ -1,0 +1,27 @@
+---
+title: "Home"
+lang: "en"
+dir: "ltr"
+description: "Hasnaa Hussein portfolio — Content Creator & Media Buyer."
+---
+{% extends "layouts/base.njk" %}
+{% block content %}
+  <section class="hero">
+    <h1>Hasnaa Hussein</h1>
+    <p>Content Creator · Media Buyer · Content Creation Coach</p>
+  </section>
+
+  <section class="posts">
+    <h2>Latest Posts</h2>
+    <ul>
+      {% for post in collections.posts | reverse %}
+        {% if post.data.lang == "en" %}
+          <li>
+            <a href="{{ post.data.permalink }}">{{ post.data.title }}</a>
+            <small>— {{ post.date | date("yyyy-MM-dd") }}</small>
+          </li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </section>
+{% endblock %}

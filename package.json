@@ -1,0 +1,16 @@
+{
+  "name": "hasnaa-portfolio",
+  "version": "1.0.0",
+  "description": "Portfolio site for Hasnaa Hussein with Netlify CMS + Eleventy",
+  "scripts": {
+    "build": "eleventy",
+    "start": "eleventy --serve",
+    "dev": "eleventy --serve"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "^1.0.0"
+  },
+  "engines": {
+    "node": ">=14"
+  }
+}

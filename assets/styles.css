@@ -1,0 +1,15 @@
+:root{
+  --bg-color:#0f0c1b;
+  --card-bg:#1d1833;
+  --text:#fff;
+}
+body{
+  background:var(--bg-color);
+  color:var(--text);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px;
+}
+a { color: #ff7e47; text-decoration: none; }
+.hero { margin-bottom: 20px; }
+.posts ul { list-style: none; padding: 0; }
+.posts li { margin-bottom: 10px; }

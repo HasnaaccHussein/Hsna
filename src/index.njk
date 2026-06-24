@@ -1,0 +1,28 @@
+---
+title: "الرئيسية"
+lang: "ar"
+dir: "rtl"
+nav_ar: "الرئيسية"
+description: "محفظة أعمال حسناء حسين — صانعة محتوى وميديا باير."
+---
+{% extends "layouts/base.njk" %}
+{% block content %}
+  <section class="hero">
+    <h1>حسناء حسين</h1>
+    <p>صانعة محتوى وميديا باير ومُدربة صناعة محتوى.</p>
+  </section>
+
+  <section class="posts">
+    <h2>أحدث المقالات</h2>
+    <ul>
+      {% for post in collections.posts | reverse %}
+        {% if post.data.lang == "ar" %}
+          <li>
+            <a href="{{ post.data.permalink }}">{{ post.data.title }}</a>
+            <small>— {{ post.date | date("yyyy-MM-dd") }}</small>
+          </li>
+        {% endif %}
+      {% endfor %}
+    </ul>
+  </section>
+{% endblock %}
